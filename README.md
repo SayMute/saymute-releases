@@ -10,8 +10,8 @@ Get the latest version from the [Releases](https://github.com/SayMute/saymute-re
 
 | Platform | File |
 |---|---|
-| macOS (Apple Silicon, arm64) | `SayMute_0.1.0_aarch64.dmg` |
-| Windows (installer) | `SayMute_0.1.0_x64-setup.exe` |
+| macOS (Apple Silicon, arm64) | `SayMute_0.1.1_aarch64.dmg` |
+| Windows (installer) | `SayMute_0.1.1_x64-setup.exe` |
 
 Each release also includes `SHA256SUMS.txt` so you can verify your download.
 
